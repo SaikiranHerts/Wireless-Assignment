@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UH Campus Network Project - 25095425</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 0; background: #f4f6f8; color: #222; }
+    header { background: #1b3a5c; color: #fff; padding: 24px; text-align: center; }
+    main { max-width: 820px; margin: 24px auto; padding: 0 16px; }
+    section { background: #fff; border-radius: 6px; padding: 16px 20px; margin-bottom: 16px; }
+    h2 { color: #1b3a5c; margin-top: 0; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; }
+    footer { text-align: center; font-size: 0.9em; color: #666; padding: 16px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>University of Hertfordshire - Campus Network Project</h1>
+    <p>7COM2008 Wireless, Mobile and Cloud Networking</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>About this site</h2>
+      <p>This is a static web page hosted on Render.com. It is reached from
+         host H1 inside a Mininet emulation (3 switches, 2 hosts and a NAT
+         gateway) to show how an on-campus network uses a cloud service.</p>
+      <p>Student ID: <strong>25095425</strong></p>
+    </section>
+
+    <section>
+      <h2>Project overview</h2>
+      <table>
+        <tr><th>Task</th><th>What was built</th><th>Tools</th></tr>
+        <tr><td>1</td><td>Two-AP Wi-Fi network with a moving station</td><td>Mininet-WiFi</td></tr>
+        <tr><td>2</td><td>Ring network linking two buildings and a server room</td><td>Mininet + ONOS</td></tr>
+        <tr><td>3</td><td>Cloud-hosted static site reached from an emulated host</td><td>Mininet NAT + Render</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Why the cloud?</h2>
+      <ul>
+        <li>No server hardware to buy or maintain on campus.</li>
+        <li>HTTPS and a global CDN are provided automatically.</li>
+        <li>Every push to GitHub redeploys the site.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>Deployed on Render.com from GitHub - 7COM2008 coursework, 25095425</footer>
+</body>
+</html>
